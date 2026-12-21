@@ -1,0 +1,480 @@
+/* =====================================
+   VAIGAI GREEN - MAIN WEBSITE DESIGN
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #25352a;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #ffffff;
+    min-height: 76px;
+    padding: 12px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #28733a;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar a {
+    color: #555;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #16852d;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    background: #16852d;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #0c6420;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: #ffffff;
+    color: #16852d;
+    border: 2px solid #16852d;
+}
+
+.secondary-btn:hover {
+    background: #eaf5eb;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HOME HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 65px 20px;
+    background:
+        linear-gradient(rgba(0,0,0,0.34), rgba(0,0,0,0.42)),
+        url("/images/maduraicity.jpeg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 900px;
+    color: #ffffff;
+}
+
+.eyebrow {
+    color: #398b43;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero .eyebrow {
+    color: #ffffff;
+}
+
+.hero h1 {
+    color: #15932e;
+    font-size: clamp(48px, 8vw, 76px);
+    font-weight: 800;
+    margin-bottom: 10px;
+    text-shadow: 1px 2px 5px rgba(0,0,0,0.3);
+}
+
+.hero h2 {
+    font-size: clamp(20px, 3vw, 29px);
+    margin-bottom: 10px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    font-size: 17px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 75px 5%;
+    text-align: center;
+}
+
+.light-section {
+    background: #f2f7f1;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 38px;
+}
+
+.section-heading h2 {
+    color: #24733a;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #6c786e;
+}
+
+/* CARDS */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.info-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 30px 22px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.11);
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.info-card h3 {
+    color: #286e39;
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+.info-card p {
+    color: #69736b;
+    margin-bottom: 18px;
+}
+
+.timing-card h4 {
+    color: #333;
+    margin: 10px 0;
+}
+
+.step-number {
+    font-size: 35px;
+    font-weight: bold;
+    color: #16852d;
+    margin-bottom: 10px;
+}
+
+.center-button {
+    margin-top: 35px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #143d25;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h2 {
+    color: #70d77e;
+    margin-bottom: 8px;
+}
+
+.footer a {
+    display: inline-block;
+    margin: 15px 0;
+    color: white;
+    text-decoration: none;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 20px;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+/* BOOKING MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.booking-box {
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 17px;
+    font-size: 30px;
+    border: none;
+    background: none;
+    color: #555;
+    cursor: pointer;
+}
+
+.booking-box h2 {
+    color: #24733a;
+    margin-bottom: 5px;
+}
+
+.booking-box > #bookingFormArea > p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.booking-box form {
+    text-align: left;
+}
+
+.booking-box label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 13px 0 5px;
+    color: #354438;
+}
+
+.booking-box input,
+.booking-box select,
+.booking-box textarea {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cdd7ce;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    background: #ffffff;
+    outline: none;
+}
+
+.booking-box input:focus,
+.booking-box select:focus,
+.booking-box textarea:focus {
+    border-color: #16852d;
+    box-shadow: 0 0 0 2px rgba(22,133,45,0.1);
+}
+
+.booking-box textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+.conditional-field {
+    display: none;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 22px;
+}
+
+.form-note {
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+}
+
+/* SUCCESS MESSAGE */
+
+.success-area {
+    text-align: center;
+    padding: 25px 5px;
+}
+
+.success-area h2 {
+    margin: 15px 0;
+}
+
+.success-icon {
+    margin: auto;
+    height: 65px;
+    width: 65px;
+    border-radius: 50%;
+    background: #16852d;
+    color: white;
+    font-size: 42px;
+    line-height: 65px;
+}
+
+#bookingIdDisplay {
+    color: #16852d;
+    margin: 12px 0;
+}
+
+#doneButton {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 700px) {
+    .header {
+        padding: 12px 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .header > .primary-btn {
+        display: none;
+    }
+
+    .navbar {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        padding: 15px;
+        background: #f5faf5;
+        border-radius: 8px;
+    }
+
+    .navbar.open {
+        display: flex;
+    }
+
+    .navbar a {
+        padding: 9px;
+        font-size: 15px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 18px;
+    }
+
+    .booking-box {
+        padding: 25px 18px;
+    }
+
+    .brand span {
+        font-size: 14px;
+    }
+}
